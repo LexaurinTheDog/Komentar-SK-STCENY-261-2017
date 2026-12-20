@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie zákona účinné od **1. 7. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu spracovania (20. 12. 2026). Slov-Lex eviduje k zákonu okrem vyhláseného znenia tri časové znenia; budúce znenie nie je ku dňu spracovania evidované. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad, doplnený fiktívnymi príkladmi.
+Komentár vykladá znenie zákona účinné od **1. 7. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu spracovania (20. 12. 2026). Slov-Lex eviduje k zákonu tri časové znenia (účinné od 1. 1. 2018, od 15. 8. 2020 a od 1. 7. 2026); budúce znenie nie je ku dňu spracovania evidované. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad, doplnený fiktívnymi príkladmi.
 
 ## Základné údaje
 

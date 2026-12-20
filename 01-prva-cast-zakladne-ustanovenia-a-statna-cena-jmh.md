@@ -72,7 +72,7 @@ Príklad: Ak predseda Národnej rady Slovenskej republiky rozhodne o ocenení za
 >
 > b) zdôvodnenie podnetu.
 
-Ustanovenie § 4 upravuje postup pri udeľovaní štátnej ceny Jozefa Miloslava Hurbana. Ide o jednoduchú, dvojstupňovú procedúru: podnet – návrh výboru – rozhodnutie predsedu.
+Ustanovenie § 4 upravuje postup pri udeľovaní štátnej ceny Jozefa Miloslava Hurbana. Ide o jednoduchú procedúru s tromi krokmi: podnet – návrh výboru – rozhodnutie predsedu.
 
 **Odsek 1** zveruje rozhodovanie **predsedovi Národnej rady Slovenskej republiky**, ktorý rozhoduje na základe **návrhu Ústavnoprávneho výboru Národnej rady Slovenskej republiky**. Návrh výboru predsedu neviaže v tom zmysle, že by bol povinný cenu udeliť; zákon mu ponecháva voľnú úvahu. Druhá veta navyše umožňuje udeliť cenu **aj bez návrhu** výboru. Návrh výboru tak nie je nevyhnutnou podmienkou platného udelenia ceny, ale štandardným podkladom rozhodnutia.
 
